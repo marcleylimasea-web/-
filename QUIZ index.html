@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Teste Misterioso</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2a0810, #4b0f1a);
+    font-family: Arial;
+    color: white;
+}
+
+.box {
+    background: rgba(0,0,0,0.4);
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    text-align: center;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff2f6d;
+    color: white;
+    cursor: pointer;
+}
+
+.resultado {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>Teste secreto 😏</h2>
+
+    <input type="text" id="nome" placeholder="Seu nome">
+    <input type="number" id="idade" placeholder="Sua idade">
+    <input type="text" id="pergunta" placeholder="Você gosta de pizza?">
+
+    <button onclick="verificar()">Ver resultado</button>
+
+    <div class="resultado" id="res"></div>
+</div>
+
+<script>
+function verificar() {
+    const nome = document.getElementById("nome").value;
+
+    if (!nome) {
+        alert("Preenche aí 😅");
+        return;
+    }
+
+    document.getElementById("res").innerText =
+        nome + ", analisamos suas respostas... 🤔\nResultado: você é 100% gay😂";
+}
+</script>
+
+</body>
+</html>
